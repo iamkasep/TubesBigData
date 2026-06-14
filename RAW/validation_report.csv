@@ -1,0 +1,7 @@
+rule,passed,detail
+Uniqueness check,True,record_id unique = True
+Null check,True,total null pada kolom wajib = 0
+Range check,True,"invalid humidity=0, invalid temp=0"
+Datatype consistency,True,"date_ok=True, numeric_ok=True"
+Referential integrity,True,country tanpa country_code=0
+Distribusi data,True,std temperature/humidity/wind > 0

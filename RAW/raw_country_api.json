@@ -1,0 +1,2666 @@
+[
+    {
+        "country_code": "ABW",
+        "country": "Aruba",
+        "region": "Latin America & Caribbean ",
+        "income_level": "High income",
+        "capital_city": "Oranjestad",
+        "longitude": "-70.0167",
+        "latitude": "12.5167"
+    },
+    {
+        "country_code": "AFE",
+        "country": "Africa Eastern and Southern",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "AFG",
+        "country": "Afghanistan",
+        "region": "Middle East, North Africa, Afghanistan & Pakistan",
+        "income_level": "Low income",
+        "capital_city": "Kabul",
+        "longitude": "69.1761",
+        "latitude": "34.5228"
+    },
+    {
+        "country_code": "AFR",
+        "country": "Africa",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "AFW",
+        "country": "Africa Western and Central",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "AGO",
+        "country": "Angola",
+        "region": "Sub-Saharan Africa ",
+        "income_level": "Lower middle income",
+        "capital_city": "Luanda",
+        "longitude": "13.242",
+        "latitude": "-8.81155"
+    },
+    {
+        "country_code": "ALB",
+        "country": "Albania",
+        "region": "Europe & Central Asia",
+        "income_level": "Upper middle income",
+        "capital_city": "Tirane",
+        "longitude": "19.8172",
+        "latitude": "41.3317"
+    },
+    {
+        "country_code": "AND",
+        "country": "Andorra",
+        "region": "Europe & Central Asia",
+        "income_level": "High income",
+        "capital_city": "Andorra la Vella",
+        "longitude": "1.5218",
+        "latitude": "42.5075"
+    },
+    {
+        "country_code": "ARB",
+        "country": "Arab World",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "ARE",
+        "country": "United Arab Emirates",
+        "region": "Middle East, North Africa, Afghanistan & Pakistan",
+        "income_level": "High income",
+        "capital_city": "Abu Dhabi",
+        "longitude": "54.3705",
+        "latitude": "24.4764"
+    },
+    {
+        "country_code": "ARG",
+        "country": "Argentina",
+        "region": "Latin America & Caribbean ",
+        "income_level": "Upper middle income",
+        "capital_city": "Buenos Aires",
+        "longitude": "-58.4173",
+        "latitude": "-34.6118"
+    },
+    {
+        "country_code": "ARM",
+        "country": "Armenia",
+        "region": "Europe & Central Asia",
+        "income_level": "Upper middle income",
+        "capital_city": "Yerevan",
+        "longitude": "44.509",
+        "latitude": "40.1596"
+    },
+    {
+        "country_code": "ASM",
+        "country": "American Samoa",
+        "region": "East Asia & Pacific",
+        "income_level": "High income",
+        "capital_city": "Pago Pago",
+        "longitude": "-170.691",
+        "latitude": "-14.2846"
+    },
+    {
+        "country_code": "ATG",
+        "country": "Antigua and Barbuda",
+        "region": "Latin America & Caribbean ",
+        "income_level": "High income",
+        "capital_city": "Saint John's",
+        "longitude": "-61.8456",
+        "latitude": "17.1175"
+    },
+    {
+        "country_code": "AUS",
+        "country": "Australia",
+        "region": "East Asia & Pacific",
+        "income_level": "High income",
+        "capital_city": "Canberra",
+        "longitude": "149.129",
+        "latitude": "-35.282"
+    },
+    {
+        "country_code": "AUT",
+        "country": "Austria",
+        "region": "Europe & Central Asia",
+        "income_level": "High income",
+        "capital_city": "Vienna",
+        "longitude": "16.3798",
+        "latitude": "48.2201"
+    },
+    {
+        "country_code": "AZE",
+        "country": "Azerbaijan",
+        "region": "Europe & Central Asia",
+        "income_level": "Upper middle income",
+        "capital_city": "Baku",
+        "longitude": "49.8932",
+        "latitude": "40.3834"
+    },
+    {
+        "country_code": "BDI",
+        "country": "Burundi",
+        "region": "Sub-Saharan Africa ",
+        "income_level": "Low income",
+        "capital_city": "Bujumbura",
+        "longitude": "29.3639",
+        "latitude": "-3.3784"
+    },
+    {
+        "country_code": "BEA",
+        "country": "East Asia & Pacific (IBRD-only countries)",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "BEC",
+        "country": "Europe & Central Asia (IBRD-only countries)",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "BEL",
+        "country": "Belgium",
+        "region": "Europe & Central Asia",
+        "income_level": "High income",
+        "capital_city": "Brussels",
+        "longitude": "4.36761",
+        "latitude": "50.8371"
+    },
+    {
+        "country_code": "BEN",
+        "country": "Benin",
+        "region": "Sub-Saharan Africa ",
+        "income_level": "Lower middle income",
+        "capital_city": "Porto-Novo",
+        "longitude": "2.6323",
+        "latitude": "6.4779"
+    },
+    {
+        "country_code": "BFA",
+        "country": "Burkina Faso",
+        "region": "Sub-Saharan Africa ",
+        "income_level": "Low income",
+        "capital_city": "Ouagadougou",
+        "longitude": "-1.53395",
+        "latitude": "12.3605"
+    },
+    {
+        "country_code": "BGD",
+        "country": "Bangladesh",
+        "region": "South Asia",
+        "income_level": "Lower middle income",
+        "capital_city": "Dhaka",
+        "longitude": "90.4113",
+        "latitude": "23.7055"
+    },
+    {
+        "country_code": "BGR",
+        "country": "Bulgaria",
+        "region": "Europe & Central Asia",
+        "income_level": "High income",
+        "capital_city": "Sofia",
+        "longitude": "23.3238",
+        "latitude": "42.7105"
+    },
+    {
+        "country_code": "BHI",
+        "country": "IBRD countries classified as high income",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "BHR",
+        "country": "Bahrain",
+        "region": "Middle East, North Africa, Afghanistan & Pakistan",
+        "income_level": "High income",
+        "capital_city": "Manama",
+        "longitude": "50.5354",
+        "latitude": "26.1921"
+    },
+    {
+        "country_code": "BHS",
+        "country": "Bahamas, The",
+        "region": "Latin America & Caribbean ",
+        "income_level": "High income",
+        "capital_city": "Nassau",
+        "longitude": "-77.339",
+        "latitude": "25.0661"
+    },
+    {
+        "country_code": "BIH",
+        "country": "Bosnia and Herzegovina",
+        "region": "Europe & Central Asia",
+        "income_level": "Upper middle income",
+        "capital_city": "Sarajevo",
+        "longitude": "18.4214",
+        "latitude": "43.8607"
+    },
+    {
+        "country_code": "BLA",
+        "country": "Latin America & the Caribbean (IBRD-only countries)",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "BLR",
+        "country": "Belarus",
+        "region": "Europe & Central Asia",
+        "income_level": "Upper middle income",
+        "capital_city": "Minsk",
+        "longitude": "27.5766",
+        "latitude": "53.9678"
+    },
+    {
+        "country_code": "BLZ",
+        "country": "Belize",
+        "region": "Latin America & Caribbean ",
+        "income_level": "Upper middle income",
+        "capital_city": "Belmopan",
+        "longitude": "-88.7713",
+        "latitude": "17.2534"
+    },
+    {
+        "country_code": "BMN",
+        "country": "Middle East, North Africa, Afghanistan & Pakistan (IBRD only)",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "BMU",
+        "country": "Bermuda",
+        "region": "North America",
+        "income_level": "High income",
+        "capital_city": "Hamilton",
+        "longitude": "-64.706",
+        "latitude": "32.3293"
+    },
+    {
+        "country_code": "BOL",
+        "country": "Bolivia",
+        "region": "Latin America & Caribbean ",
+        "income_level": "Lower middle income",
+        "capital_city": "La Paz",
+        "longitude": "-66.1936",
+        "latitude": "-13.9908"
+    },
+    {
+        "country_code": "BRA",
+        "country": "Brazil",
+        "region": "Latin America & Caribbean ",
+        "income_level": "Upper middle income",
+        "capital_city": "Brasilia",
+        "longitude": "-47.9292",
+        "latitude": "-15.7801"
+    },
+    {
+        "country_code": "BRB",
+        "country": "Barbados",
+        "region": "Latin America & Caribbean ",
+        "income_level": "High income",
+        "capital_city": "Bridgetown",
+        "longitude": "-59.6105",
+        "latitude": "13.0935"
+    },
+    {
+        "country_code": "BRN",
+        "country": "Brunei Darussalam",
+        "region": "East Asia & Pacific",
+        "income_level": "High income",
+        "capital_city": "Bandar Seri Begawan",
+        "longitude": "114.946",
+        "latitude": "4.94199"
+    },
+    {
+        "country_code": "BSS",
+        "country": "Sub-Saharan Africa (IBRD-only countries)",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "BTN",
+        "country": "Bhutan",
+        "region": "South Asia",
+        "income_level": "Lower middle income",
+        "capital_city": "Thimphu",
+        "longitude": "89.6177",
+        "latitude": "27.5768"
+    },
+    {
+        "country_code": "BWA",
+        "country": "Botswana",
+        "region": "Sub-Saharan Africa ",
+        "income_level": "Upper middle income",
+        "capital_city": "Gaborone",
+        "longitude": "25.9201",
+        "latitude": "-24.6544"
+    },
+    {
+        "country_code": "CAA",
+        "country": "Sub-Saharan Africa (IFC classification)",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "CAF",
+        "country": "Central African Republic",
+        "region": "Sub-Saharan Africa ",
+        "income_level": "Low income",
+        "capital_city": "Bangui",
+        "longitude": "21.6407",
+        "latitude": "5.63056"
+    },
+    {
+        "country_code": "CAN",
+        "country": "Canada",
+        "region": "North America",
+        "income_level": "High income",
+        "capital_city": "Ottawa",
+        "longitude": "-75.6919",
+        "latitude": "45.4215"
+    },
+    {
+        "country_code": "CEA",
+        "country": "East Asia and the Pacific (IFC classification)",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "CEB",
+        "country": "Central Europe and the Baltics",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "CEU",
+        "country": "Europe and Central Asia (IFC classification)",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "CHE",
+        "country": "Switzerland",
+        "region": "Europe & Central Asia",
+        "income_level": "High income",
+        "capital_city": "Bern",
+        "longitude": "7.44821",
+        "latitude": "46.948"
+    },
+    {
+        "country_code": "CHI",
+        "country": "Channel Islands",
+        "region": "Europe & Central Asia",
+        "income_level": "High income",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "CHL",
+        "country": "Chile",
+        "region": "Latin America & Caribbean ",
+        "income_level": "High income",
+        "capital_city": "Santiago",
+        "longitude": "-70.6475",
+        "latitude": "-33.475"
+    },
+    {
+        "country_code": "CHN",
+        "country": "China",
+        "region": "East Asia & Pacific",
+        "income_level": "Upper middle income",
+        "capital_city": "Beijing",
+        "longitude": "116.286",
+        "latitude": "40.0495"
+    },
+    {
+        "country_code": "CIV",
+        "country": "Cote d'Ivoire",
+        "region": "Sub-Saharan Africa ",
+        "income_level": "Lower middle income",
+        "capital_city": "Yamoussoukro",
+        "longitude": "-4.0305",
+        "latitude": "5.332"
+    },
+    {
+        "country_code": "CLA",
+        "country": "Latin America and the Caribbean (IFC classification)",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "CME",
+        "country": "Middle East and North Africa (IFC classification)",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "CMR",
+        "country": "Cameroon",
+        "region": "Sub-Saharan Africa ",
+        "income_level": "Lower middle income",
+        "capital_city": "Yaounde",
+        "longitude": "11.5174",
+        "latitude": "3.8721"
+    },
+    {
+        "country_code": "COD",
+        "country": "Congo, Dem. Rep.",
+        "region": "Sub-Saharan Africa ",
+        "income_level": "Low income",
+        "capital_city": "Kinshasa",
+        "longitude": "15.3222",
+        "latitude": "-4.325"
+    },
+    {
+        "country_code": "COG",
+        "country": "Congo, Rep.",
+        "region": "Sub-Saharan Africa ",
+        "income_level": "Lower middle income",
+        "capital_city": "Brazzaville",
+        "longitude": "15.2662",
+        "latitude": "-4.2767"
+    },
+    {
+        "country_code": "COL",
+        "country": "Colombia",
+        "region": "Latin America & Caribbean ",
+        "income_level": "Upper middle income",
+        "capital_city": "Bogota",
+        "longitude": "-74.082",
+        "latitude": "4.60987"
+    },
+    {
+        "country_code": "COM",
+        "country": "Comoros",
+        "region": "Sub-Saharan Africa ",
+        "income_level": "Lower middle income",
+        "capital_city": "Moroni",
+        "longitude": "43.2418",
+        "latitude": "-11.6986"
+    },
+    {
+        "country_code": "CPV",
+        "country": "Cabo Verde",
+        "region": "Sub-Saharan Africa ",
+        "income_level": "Upper middle income",
+        "capital_city": "Praia",
+        "longitude": "-23.5087",
+        "latitude": "14.9218"
+    },
+    {
+        "country_code": "CRI",
+        "country": "Costa Rica",
+        "region": "Latin America & Caribbean ",
+        "income_level": "High income",
+        "capital_city": "San Jose",
+        "longitude": "-84.0089",
+        "latitude": "9.63701"
+    },
+    {
+        "country_code": "CSA",
+        "country": "South Asia (IFC classification)",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "CSS",
+        "country": "Caribbean small states",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "CUB",
+        "country": "Cuba",
+        "region": "Latin America & Caribbean ",
+        "income_level": "Upper middle income",
+        "capital_city": "Havana",
+        "longitude": "-82.3667",
+        "latitude": "23.1333"
+    },
+    {
+        "country_code": "CUW",
+        "country": "Curacao",
+        "region": "Latin America & Caribbean ",
+        "income_level": "High income",
+        "capital_city": "Willemstad",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "CYM",
+        "country": "Cayman Islands",
+        "region": "Latin America & Caribbean ",
+        "income_level": "High income",
+        "capital_city": "George Town",
+        "longitude": "-81.3857",
+        "latitude": "19.3022"
+    },
+    {
+        "country_code": "CYP",
+        "country": "Cyprus",
+        "region": "Europe & Central Asia",
+        "income_level": "High income",
+        "capital_city": "Nicosia",
+        "longitude": "33.3736",
+        "latitude": "35.1676"
+    },
+    {
+        "country_code": "CZE",
+        "country": "Czechia",
+        "region": "Europe & Central Asia",
+        "income_level": "High income",
+        "capital_city": "Prague",
+        "longitude": "14.4205",
+        "latitude": "50.0878"
+    },
+    {
+        "country_code": "DEA",
+        "country": "East Asia & Pacific (IDA-eligible countries)",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "DEC",
+        "country": "Europe & Central Asia (IDA-eligible countries)",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "DEU",
+        "country": "Germany",
+        "region": "Europe & Central Asia",
+        "income_level": "High income",
+        "capital_city": "Berlin",
+        "longitude": "13.4115",
+        "latitude": "52.5235"
+    },
+    {
+        "country_code": "DJI",
+        "country": "Djibouti",
+        "region": "Middle East, North Africa, Afghanistan & Pakistan",
+        "income_level": "Lower middle income",
+        "capital_city": "Djibouti",
+        "longitude": "43.1425",
+        "latitude": "11.5806"
+    },
+    {
+        "country_code": "DLA",
+        "country": "Latin America & the Caribbean (IDA-eligible countries)",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "DMA",
+        "country": "Dominica",
+        "region": "Latin America & Caribbean ",
+        "income_level": "Upper middle income",
+        "capital_city": "Roseau",
+        "longitude": "-61.39",
+        "latitude": "15.2976"
+    },
+    {
+        "country_code": "DMN",
+        "country": "Middle East, North Africa, Afghanistan & Pakistan (IDA total)",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "DNK",
+        "country": "Denmark",
+        "region": "Europe & Central Asia",
+        "income_level": "High income",
+        "capital_city": "Copenhagen",
+        "longitude": "12.5681",
+        "latitude": "55.6763"
+    },
+    {
+        "country_code": "DNS",
+        "country": "IDA countries in Sub-Saharan Africa not classified as fragile situations ",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "DOM",
+        "country": "Dominican Republic",
+        "region": "Latin America & Caribbean ",
+        "income_level": "Upper middle income",
+        "capital_city": "Santo Domingo",
+        "longitude": "-69.8908",
+        "latitude": "18.479"
+    },
+    {
+        "country_code": "DSA",
+        "country": "South Asia (IDA-eligible countries)",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "DSF",
+        "country": "IDA countries in Sub-Saharan Africa classified as fragile situations ",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "DSS",
+        "country": "Sub-Saharan Africa (IDA-eligible countries)",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "DZA",
+        "country": "Algeria",
+        "region": "Middle East, North Africa, Afghanistan & Pakistan",
+        "income_level": "Upper middle income",
+        "capital_city": "Algiers",
+        "longitude": "3.05097",
+        "latitude": "36.7397"
+    },
+    {
+        "country_code": "EAP",
+        "country": "East Asia & Pacific (excluding high income)",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "EAR",
+        "country": "Early-demographic dividend",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "EAS",
+        "country": "East Asia & Pacific",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "ECA",
+        "country": "Europe & Central Asia (excluding high income)",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "ECS",
+        "country": "Europe & Central Asia",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "ECU",
+        "country": "Ecuador",
+        "region": "Latin America & Caribbean ",
+        "income_level": "Upper middle income",
+        "capital_city": "Quito",
+        "longitude": "-78.5243",
+        "latitude": "-0.229498"
+    },
+    {
+        "country_code": "EGY",
+        "country": "Egypt, Arab Rep.",
+        "region": "Middle East, North Africa, Afghanistan & Pakistan",
+        "income_level": "Lower middle income",
+        "capital_city": "Cairo",
+        "longitude": "31.2461",
+        "latitude": "30.0982"
+    },
+    {
+        "country_code": "EMU",
+        "country": "Euro area",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "ERI",
+        "country": "Eritrea",
+        "region": "Sub-Saharan Africa ",
+        "income_level": "Low income",
+        "capital_city": "Asmara",
+        "longitude": "38.9183",
+        "latitude": "15.3315"
+    },
+    {
+        "country_code": "ESP",
+        "country": "Spain",
+        "region": "Europe & Central Asia",
+        "income_level": "High income",
+        "capital_city": "Madrid",
+        "longitude": "-3.70327",
+        "latitude": "40.4167"
+    },
+    {
+        "country_code": "EST",
+        "country": "Estonia",
+        "region": "Europe & Central Asia",
+        "income_level": "High income",
+        "capital_city": "Tallinn",
+        "longitude": "24.7586",
+        "latitude": "59.4392"
+    },
+    {
+        "country_code": "ETH",
+        "country": "Ethiopia",
+        "region": "Sub-Saharan Africa ",
+        "income_level": "Not classified",
+        "capital_city": "Addis Ababa",
+        "longitude": "38.7468",
+        "latitude": "9.02274"
+    },
+    {
+        "country_code": "EUU",
+        "country": "European Union",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "FCS",
+        "country": "Fragile and conflict affected situations",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "FIN",
+        "country": "Finland",
+        "region": "Europe & Central Asia",
+        "income_level": "High income",
+        "capital_city": "Helsinki",
+        "longitude": "24.9525",
+        "latitude": "60.1608"
+    },
+    {
+        "country_code": "FJI",
+        "country": "Fiji",
+        "region": "East Asia & Pacific",
+        "income_level": "Upper middle income",
+        "capital_city": "Suva",
+        "longitude": "178.399",
+        "latitude": "-18.1149"
+    },
+    {
+        "country_code": "FRA",
+        "country": "France",
+        "region": "Europe & Central Asia",
+        "income_level": "High income",
+        "capital_city": "Paris",
+        "longitude": "2.35097",
+        "latitude": "48.8566"
+    },
+    {
+        "country_code": "FRO",
+        "country": "Faroe Islands",
+        "region": "Europe & Central Asia",
+        "income_level": "High income",
+        "capital_city": "Torshavn",
+        "longitude": "-6.91181",
+        "latitude": "61.8926"
+    },
+    {
+        "country_code": "FSM",
+        "country": "Micronesia, Fed. Sts.",
+        "region": "East Asia & Pacific",
+        "income_level": "Lower middle income",
+        "capital_city": "Palikir",
+        "longitude": "158.185",
+        "latitude": "6.91771"
+    },
+    {
+        "country_code": "FXS",
+        "country": "IDA countries classified as fragile situations, excluding Sub-Saharan Africa",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "GAB",
+        "country": "Gabon",
+        "region": "Sub-Saharan Africa ",
+        "income_level": "Upper middle income",
+        "capital_city": "Libreville",
+        "longitude": "9.45162",
+        "latitude": "0.38832"
+    },
+    {
+        "country_code": "GBR",
+        "country": "United Kingdom",
+        "region": "Europe & Central Asia",
+        "income_level": "High income",
+        "capital_city": "London",
+        "longitude": "-0.126236",
+        "latitude": "51.5002"
+    },
+    {
+        "country_code": "GEO",
+        "country": "Georgia",
+        "region": "Europe & Central Asia",
+        "income_level": "Upper middle income",
+        "capital_city": "Tbilisi",
+        "longitude": "44.793",
+        "latitude": "41.71"
+    },
+    {
+        "country_code": "GHA",
+        "country": "Ghana",
+        "region": "Sub-Saharan Africa ",
+        "income_level": "Lower middle income",
+        "capital_city": "Accra",
+        "longitude": "-0.20795",
+        "latitude": "5.57045"
+    },
+    {
+        "country_code": "GIB",
+        "country": "Gibraltar",
+        "region": "Europe & Central Asia",
+        "income_level": "High income",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "GIN",
+        "country": "Guinea",
+        "region": "Sub-Saharan Africa ",
+        "income_level": "Lower middle income",
+        "capital_city": "Conakry",
+        "longitude": "-13.7",
+        "latitude": "9.51667"
+    },
+    {
+        "country_code": "GMB",
+        "country": "Gambia, The",
+        "region": "Sub-Saharan Africa ",
+        "income_level": "Low income",
+        "capital_city": "Banjul",
+        "longitude": "-16.5885",
+        "latitude": "13.4495"
+    },
+    {
+        "country_code": "GNB",
+        "country": "Guinea-Bissau",
+        "region": "Sub-Saharan Africa ",
+        "income_level": "Low income",
+        "capital_city": "Bissau",
+        "longitude": "-15.1804",
+        "latitude": "11.8037"
+    },
+    {
+        "country_code": "GNQ",
+        "country": "Equatorial Guinea",
+        "region": "Sub-Saharan Africa ",
+        "income_level": "Upper middle income",
+        "capital_city": "Malabo",
+        "longitude": "8.7741",
+        "latitude": "3.7523"
+    },
+    {
+        "country_code": "GRC",
+        "country": "Greece",
+        "region": "Europe & Central Asia",
+        "income_level": "High income",
+        "capital_city": "Athens",
+        "longitude": "23.7166",
+        "latitude": "37.9792"
+    },
+    {
+        "country_code": "GRD",
+        "country": "Grenada",
+        "region": "Latin America & Caribbean ",
+        "income_level": "Upper middle income",
+        "capital_city": "Saint George's",
+        "longitude": "-61.7449",
+        "latitude": "12.0653"
+    },
+    {
+        "country_code": "GRL",
+        "country": "Greenland",
+        "region": "Europe & Central Asia",
+        "income_level": "High income",
+        "capital_city": "Nuuk",
+        "longitude": "-51.7214",
+        "latitude": "64.1836"
+    },
+    {
+        "country_code": "GTM",
+        "country": "Guatemala",
+        "region": "Latin America & Caribbean ",
+        "income_level": "Upper middle income",
+        "capital_city": "Guatemala City",
+        "longitude": "-90.5328",
+        "latitude": "14.6248"
+    },
+    {
+        "country_code": "GUM",
+        "country": "Guam",
+        "region": "East Asia & Pacific",
+        "income_level": "High income",
+        "capital_city": "Agana",
+        "longitude": "144.794",
+        "latitude": "13.4443"
+    },
+    {
+        "country_code": "GUY",
+        "country": "Guyana",
+        "region": "Latin America & Caribbean ",
+        "income_level": "High income",
+        "capital_city": "Georgetown",
+        "longitude": "-58.1548",
+        "latitude": "6.80461"
+    },
+    {
+        "country_code": "HIC",
+        "country": "High income",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "HKG",
+        "country": "Hong Kong SAR, China",
+        "region": "East Asia & Pacific",
+        "income_level": "High income",
+        "capital_city": "",
+        "longitude": "114.109",
+        "latitude": "22.3964"
+    },
+    {
+        "country_code": "HND",
+        "country": "Honduras",
+        "region": "Latin America & Caribbean ",
+        "income_level": "Lower middle income",
+        "capital_city": "Tegucigalpa",
+        "longitude": "-87.4667",
+        "latitude": "15.1333"
+    },
+    {
+        "country_code": "HPC",
+        "country": "Heavily indebted poor countries (HIPC)",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "HRV",
+        "country": "Croatia",
+        "region": "Europe & Central Asia",
+        "income_level": "High income",
+        "capital_city": "Zagreb",
+        "longitude": "15.9614",
+        "latitude": "45.8069"
+    },
+    {
+        "country_code": "HTI",
+        "country": "Haiti",
+        "region": "Latin America & Caribbean ",
+        "income_level": "Lower middle income",
+        "capital_city": "Port-au-Prince",
+        "longitude": "-72.3288",
+        "latitude": "18.5392"
+    },
+    {
+        "country_code": "HUN",
+        "country": "Hungary",
+        "region": "Europe & Central Asia",
+        "income_level": "High income",
+        "capital_city": "Budapest",
+        "longitude": "19.0408",
+        "latitude": "47.4984"
+    },
+    {
+        "country_code": "IBB",
+        "country": "IBRD, including blend",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "IBD",
+        "country": "IBRD only",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "IBT",
+        "country": "IDA & IBRD total",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "IDA",
+        "country": "IDA total",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "IDB",
+        "country": "IDA blend",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "IDN",
+        "country": "Indonesia",
+        "region": "East Asia & Pacific",
+        "income_level": "Upper middle income",
+        "capital_city": "Jakarta",
+        "longitude": "106.83",
+        "latitude": "-6.19752"
+    },
+    {
+        "country_code": "IDX",
+        "country": "IDA only",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "IMN",
+        "country": "Isle of Man",
+        "region": "Europe & Central Asia",
+        "income_level": "High income",
+        "capital_city": "Douglas",
+        "longitude": "-4.47928",
+        "latitude": "54.1509"
+    },
+    {
+        "country_code": "IND",
+        "country": "India",
+        "region": "South Asia",
+        "income_level": "Lower middle income",
+        "capital_city": "New Delhi",
+        "longitude": "77.225",
+        "latitude": "28.6353"
+    },
+    {
+        "country_code": "INX",
+        "country": "Not classified",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "IRL",
+        "country": "Ireland",
+        "region": "Europe & Central Asia",
+        "income_level": "High income",
+        "capital_city": "Dublin",
+        "longitude": "-6.26749",
+        "latitude": "53.3441"
+    },
+    {
+        "country_code": "IRN",
+        "country": "Iran, Islamic Rep.",
+        "region": "Middle East, North Africa, Afghanistan & Pakistan",
+        "income_level": "Upper middle income",
+        "capital_city": "Tehran",
+        "longitude": "51.4447",
+        "latitude": "35.6878"
+    },
+    {
+        "country_code": "IRQ",
+        "country": "Iraq",
+        "region": "Middle East, North Africa, Afghanistan & Pakistan",
+        "income_level": "Upper middle income",
+        "capital_city": "Baghdad",
+        "longitude": "44.394",
+        "latitude": "33.3302"
+    },
+    {
+        "country_code": "ISL",
+        "country": "Iceland",
+        "region": "Europe & Central Asia",
+        "income_level": "High income",
+        "capital_city": "Reykjavik",
+        "longitude": "-21.8952",
+        "latitude": "64.1353"
+    },
+    {
+        "country_code": "ISR",
+        "country": "Israel",
+        "region": "Middle East, North Africa, Afghanistan & Pakistan",
+        "income_level": "High income",
+        "capital_city": "",
+        "longitude": "35.2035",
+        "latitude": "31.7717"
+    },
+    {
+        "country_code": "ITA",
+        "country": "Italy",
+        "region": "Europe & Central Asia",
+        "income_level": "High income",
+        "capital_city": "Rome",
+        "longitude": "12.4823",
+        "latitude": "41.8955"
+    },
+    {
+        "country_code": "JAM",
+        "country": "Jamaica",
+        "region": "Latin America & Caribbean ",
+        "income_level": "Upper middle income",
+        "capital_city": "Kingston",
+        "longitude": "-76.792",
+        "latitude": "17.9927"
+    },
+    {
+        "country_code": "JOR",
+        "country": "Jordan",
+        "region": "Middle East, North Africa, Afghanistan & Pakistan",
+        "income_level": "Lower middle income",
+        "capital_city": "Amman",
+        "longitude": "35.9263",
+        "latitude": "31.9497"
+    },
+    {
+        "country_code": "JPN",
+        "country": "Japan",
+        "region": "East Asia & Pacific",
+        "income_level": "High income",
+        "capital_city": "Tokyo",
+        "longitude": "139.77",
+        "latitude": "35.67"
+    },
+    {
+        "country_code": "KAZ",
+        "country": "Kazakhstan",
+        "region": "Europe & Central Asia",
+        "income_level": "Upper middle income",
+        "capital_city": "Astana",
+        "longitude": "71.4382",
+        "latitude": "51.1879"
+    },
+    {
+        "country_code": "KEN",
+        "country": "Kenya",
+        "region": "Sub-Saharan Africa ",
+        "income_level": "Lower middle income",
+        "capital_city": "Nairobi",
+        "longitude": "36.8126",
+        "latitude": "-1.27975"
+    },
+    {
+        "country_code": "KGZ",
+        "country": "Kyrgyz Republic",
+        "region": "Europe & Central Asia",
+        "income_level": "Lower middle income",
+        "capital_city": "Bishkek",
+        "longitude": "74.6057",
+        "latitude": "42.8851"
+    },
+    {
+        "country_code": "KHM",
+        "country": "Cambodia",
+        "region": "East Asia & Pacific",
+        "income_level": "Lower middle income",
+        "capital_city": "Phnom Penh",
+        "longitude": "104.874",
+        "latitude": "11.5556"
+    },
+    {
+        "country_code": "KIR",
+        "country": "Kiribati",
+        "region": "East Asia & Pacific",
+        "income_level": "Lower middle income",
+        "capital_city": "Tarawa",
+        "longitude": "172.979",
+        "latitude": "1.32905"
+    },
+    {
+        "country_code": "KNA",
+        "country": "St. Kitts and Nevis",
+        "region": "Latin America & Caribbean ",
+        "income_level": "High income",
+        "capital_city": "Basseterre",
+        "longitude": "-62.7309",
+        "latitude": "17.3"
+    },
+    {
+        "country_code": "KOR",
+        "country": "Korea, Rep.",
+        "region": "East Asia & Pacific",
+        "income_level": "High income",
+        "capital_city": "Seoul",
+        "longitude": "126.957",
+        "latitude": "37.5323"
+    },
+    {
+        "country_code": "KWT",
+        "country": "Kuwait",
+        "region": "Middle East, North Africa, Afghanistan & Pakistan",
+        "income_level": "High income",
+        "capital_city": "Kuwait City",
+        "longitude": "47.9824",
+        "latitude": "29.3721"
+    },
+    {
+        "country_code": "LAC",
+        "country": "Latin America & Caribbean (excluding high income)",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "LAO",
+        "country": "Lao PDR",
+        "region": "East Asia & Pacific",
+        "income_level": "Lower middle income",
+        "capital_city": "Vientiane",
+        "longitude": "102.177",
+        "latitude": "18.5826"
+    },
+    {
+        "country_code": "LBN",
+        "country": "Lebanon",
+        "region": "Middle East, North Africa, Afghanistan & Pakistan",
+        "income_level": "Lower middle income",
+        "capital_city": "Beirut",
+        "longitude": "35.5134",
+        "latitude": "33.8872"
+    },
+    {
+        "country_code": "LBR",
+        "country": "Liberia",
+        "region": "Sub-Saharan Africa ",
+        "income_level": "Low income",
+        "capital_city": "Monrovia",
+        "longitude": "-10.7957",
+        "latitude": "6.30039"
+    },
+    {
+        "country_code": "LBY",
+        "country": "Libya",
+        "region": "Middle East, North Africa, Afghanistan & Pakistan",
+        "income_level": "Upper middle income",
+        "capital_city": "Tripoli",
+        "longitude": "13.1072",
+        "latitude": "32.8578"
+    },
+    {
+        "country_code": "LCA",
+        "country": "St. Lucia",
+        "region": "Latin America & Caribbean ",
+        "income_level": "Upper middle income",
+        "capital_city": "Castries",
+        "longitude": "-60.9832",
+        "latitude": "14"
+    },
+    {
+        "country_code": "LCN",
+        "country": "Latin America & Caribbean ",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "LDC",
+        "country": "Least developed countries: UN classification",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "LIC",
+        "country": "Low income",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "LIE",
+        "country": "Liechtenstein",
+        "region": "Europe & Central Asia",
+        "income_level": "High income",
+        "capital_city": "Vaduz",
+        "longitude": "9.52148",
+        "latitude": "47.1411"
+    },
+    {
+        "country_code": "LKA",
+        "country": "Sri Lanka",
+        "region": "South Asia",
+        "income_level": "Lower middle income",
+        "capital_city": "Colombo",
+        "longitude": "79.8528",
+        "latitude": "6.92148"
+    },
+    {
+        "country_code": "LMC",
+        "country": "Lower middle income",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "LMY",
+        "country": "Low & middle income",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "LSO",
+        "country": "Lesotho",
+        "region": "Sub-Saharan Africa ",
+        "income_level": "Lower middle income",
+        "capital_city": "Maseru",
+        "longitude": "27.7167",
+        "latitude": "-29.5208"
+    },
+    {
+        "country_code": "LTE",
+        "country": "Late-demographic dividend",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "LTU",
+        "country": "Lithuania",
+        "region": "Europe & Central Asia",
+        "income_level": "High income",
+        "capital_city": "Vilnius",
+        "longitude": "25.2799",
+        "latitude": "54.6896"
+    },
+    {
+        "country_code": "LUX",
+        "country": "Luxembourg",
+        "region": "Europe & Central Asia",
+        "income_level": "High income",
+        "capital_city": "Luxembourg",
+        "longitude": "6.1296",
+        "latitude": "49.61"
+    },
+    {
+        "country_code": "LVA",
+        "country": "Latvia",
+        "region": "Europe & Central Asia",
+        "income_level": "High income",
+        "capital_city": "Riga",
+        "longitude": "24.1048",
+        "latitude": "56.9465"
+    },
+    {
+        "country_code": "MAC",
+        "country": "Macao SAR, China",
+        "region": "East Asia & Pacific",
+        "income_level": "High income",
+        "capital_city": "",
+        "longitude": "113.55",
+        "latitude": "22.1667"
+    },
+    {
+        "country_code": "MAF",
+        "country": "St. Martin (French part)",
+        "region": "Latin America & Caribbean ",
+        "income_level": "High income",
+        "capital_city": "Marigot",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "MAR",
+        "country": "Morocco",
+        "region": "Middle East, North Africa, Afghanistan & Pakistan",
+        "income_level": "Lower middle income",
+        "capital_city": "Rabat",
+        "longitude": "-6.8704",
+        "latitude": "33.9905"
+    },
+    {
+        "country_code": "MCO",
+        "country": "Monaco",
+        "region": "Europe & Central Asia",
+        "income_level": "High income",
+        "capital_city": "Monaco",
+        "longitude": "7.41891",
+        "latitude": "43.7325"
+    },
+    {
+        "country_code": "MDA",
+        "country": "Moldova",
+        "region": "Europe & Central Asia",
+        "income_level": "Upper middle income",
+        "capital_city": "Chisinau",
+        "longitude": "28.8497",
+        "latitude": "47.0167"
+    },
+    {
+        "country_code": "MDE",
+        "country": "Middle East (developing only)",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "MDG",
+        "country": "Madagascar",
+        "region": "Sub-Saharan Africa ",
+        "income_level": "Low income",
+        "capital_city": "Antananarivo",
+        "longitude": "45.7167",
+        "latitude": "-20.4667"
+    },
+    {
+        "country_code": "MDV",
+        "country": "Maldives",
+        "region": "South Asia",
+        "income_level": "Upper middle income",
+        "capital_city": "Male",
+        "longitude": "73.5109",
+        "latitude": "4.1742"
+    },
+    {
+        "country_code": "MEA",
+        "country": "Middle East, North Africa, Afghanistan & Pakistan",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "MEX",
+        "country": "Mexico",
+        "region": "Latin America & Caribbean ",
+        "income_level": "Upper middle income",
+        "capital_city": "Mexico City",
+        "longitude": "-99.1276",
+        "latitude": "19.427"
+    },
+    {
+        "country_code": "MHL",
+        "country": "Marshall Islands",
+        "region": "East Asia & Pacific",
+        "income_level": "Upper middle income",
+        "capital_city": "Majuro",
+        "longitude": "171.135",
+        "latitude": "7.11046"
+    },
+    {
+        "country_code": "MIC",
+        "country": "Middle income",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "MKD",
+        "country": "North Macedonia",
+        "region": "Europe & Central Asia",
+        "income_level": "Upper middle income",
+        "capital_city": "Skopje",
+        "longitude": "21.4361",
+        "latitude": "42.0024"
+    },
+    {
+        "country_code": "MLI",
+        "country": "Mali",
+        "region": "Sub-Saharan Africa ",
+        "income_level": "Low income",
+        "capital_city": "Bamako",
+        "longitude": "-7.50034",
+        "latitude": "13.5667"
+    },
+    {
+        "country_code": "MLT",
+        "country": "Malta",
+        "region": "Middle East, North Africa, Afghanistan & Pakistan",
+        "income_level": "High income",
+        "capital_city": "Valletta",
+        "longitude": "14.5189",
+        "latitude": "35.9042"
+    },
+    {
+        "country_code": "MMR",
+        "country": "Myanmar",
+        "region": "East Asia & Pacific",
+        "income_level": "Lower middle income",
+        "capital_city": "Naypyidaw",
+        "longitude": "95.9562",
+        "latitude": "21.914"
+    },
+    {
+        "country_code": "MNA",
+        "country": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "MNE",
+        "country": "Montenegro",
+        "region": "Europe & Central Asia",
+        "income_level": "Upper middle income",
+        "capital_city": "Podgorica",
+        "longitude": "19.2595",
+        "latitude": "42.4602"
+    },
+    {
+        "country_code": "MNG",
+        "country": "Mongolia",
+        "region": "East Asia & Pacific",
+        "income_level": "Upper middle income",
+        "capital_city": "Ulaanbaatar",
+        "longitude": "106.937",
+        "latitude": "47.9129"
+    },
+    {
+        "country_code": "MNP",
+        "country": "Northern Mariana Islands",
+        "region": "East Asia & Pacific",
+        "income_level": "High income",
+        "capital_city": "Saipan",
+        "longitude": "145.765",
+        "latitude": "15.1935"
+    },
+    {
+        "country_code": "MOZ",
+        "country": "Mozambique",
+        "region": "Sub-Saharan Africa ",
+        "income_level": "Low income",
+        "capital_city": "Maputo",
+        "longitude": "32.5713",
+        "latitude": "-25.9664"
+    },
+    {
+        "country_code": "MRT",
+        "country": "Mauritania",
+        "region": "Sub-Saharan Africa ",
+        "income_level": "Lower middle income",
+        "capital_city": "Nouakchott",
+        "longitude": "-15.9824",
+        "latitude": "18.2367"
+    },
+    {
+        "country_code": "MUS",
+        "country": "Mauritius",
+        "region": "Sub-Saharan Africa ",
+        "income_level": "Upper middle income",
+        "capital_city": "Port Louis",
+        "longitude": "57.4977",
+        "latitude": "-20.1605"
+    },
+    {
+        "country_code": "MWI",
+        "country": "Malawi",
+        "region": "Sub-Saharan Africa ",
+        "income_level": "Low income",
+        "capital_city": "Lilongwe",
+        "longitude": "33.7703",
+        "latitude": "-13.9899"
+    },
+    {
+        "country_code": "MYS",
+        "country": "Malaysia",
+        "region": "East Asia & Pacific",
+        "income_level": "Upper middle income",
+        "capital_city": "Kuala Lumpur",
+        "longitude": "101.684",
+        "latitude": "3.12433"
+    },
+    {
+        "country_code": "NAC",
+        "country": "North America",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "NAF",
+        "country": "North Africa",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "NAM",
+        "country": "Namibia",
+        "region": "Sub-Saharan Africa ",
+        "income_level": "Lower middle income",
+        "capital_city": "Windhoek",
+        "longitude": "17.0931",
+        "latitude": "-22.5648"
+    },
+    {
+        "country_code": "NCL",
+        "country": "New Caledonia",
+        "region": "East Asia & Pacific",
+        "income_level": "High income",
+        "capital_city": "Noum'ea",
+        "longitude": "166.464",
+        "latitude": "-22.2677"
+    },
+    {
+        "country_code": "NER",
+        "country": "Niger",
+        "region": "Sub-Saharan Africa ",
+        "income_level": "Low income",
+        "capital_city": "Niamey",
+        "longitude": "2.1073",
+        "latitude": "13.514"
+    },
+    {
+        "country_code": "NGA",
+        "country": "Nigeria",
+        "region": "Sub-Saharan Africa ",
+        "income_level": "Lower middle income",
+        "capital_city": "Abuja",
+        "longitude": "7.48906",
+        "latitude": "9.05804"
+    },
+    {
+        "country_code": "NIC",
+        "country": "Nicaragua",
+        "region": "Latin America & Caribbean ",
+        "income_level": "Lower middle income",
+        "capital_city": "Managua",
+        "longitude": "-86.2734",
+        "latitude": "12.1475"
+    },
+    {
+        "country_code": "NLD",
+        "country": "Netherlands",
+        "region": "Europe & Central Asia",
+        "income_level": "High income",
+        "capital_city": "Amsterdam",
+        "longitude": "4.89095",
+        "latitude": "52.3738"
+    },
+    {
+        "country_code": "NOR",
+        "country": "Norway",
+        "region": "Europe & Central Asia",
+        "income_level": "High income",
+        "capital_city": "Oslo",
+        "longitude": "10.7387",
+        "latitude": "59.9138"
+    },
+    {
+        "country_code": "NPL",
+        "country": "Nepal",
+        "region": "South Asia",
+        "income_level": "Lower middle income",
+        "capital_city": "Kathmandu",
+        "longitude": "85.3157",
+        "latitude": "27.6939"
+    },
+    {
+        "country_code": "NRS",
+        "country": "Non-resource rich Sub-Saharan Africa countries",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "NRU",
+        "country": "Nauru",
+        "region": "East Asia & Pacific",
+        "income_level": "High income",
+        "capital_city": "Yaren District",
+        "longitude": "166.920867",
+        "latitude": "-0.5477"
+    },
+    {
+        "country_code": "NXS",
+        "country": "IDA countries not classified as fragile situations, excluding Sub-Saharan Africa",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "NZL",
+        "country": "New Zealand",
+        "region": "East Asia & Pacific",
+        "income_level": "High income",
+        "capital_city": "Wellington",
+        "longitude": "174.776",
+        "latitude": "-41.2865"
+    },
+    {
+        "country_code": "OED",
+        "country": "OECD members",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "OMN",
+        "country": "Oman",
+        "region": "Middle East, North Africa, Afghanistan & Pakistan",
+        "income_level": "High income",
+        "capital_city": "Muscat",
+        "longitude": "58.5874",
+        "latitude": "23.6105"
+    },
+    {
+        "country_code": "OSS",
+        "country": "Other small states",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "PAK",
+        "country": "Pakistan",
+        "region": "Middle East, North Africa, Afghanistan & Pakistan",
+        "income_level": "Lower middle income",
+        "capital_city": "Islamabad",
+        "longitude": "72.8",
+        "latitude": "30.5167"
+    },
+    {
+        "country_code": "PAN",
+        "country": "Panama",
+        "region": "Latin America & Caribbean ",
+        "income_level": "High income",
+        "capital_city": "Panama City",
+        "longitude": "-79.5188",
+        "latitude": "8.99427"
+    },
+    {
+        "country_code": "PER",
+        "country": "Peru",
+        "region": "Latin America & Caribbean ",
+        "income_level": "Upper middle income",
+        "capital_city": "Lima",
+        "longitude": "-77.0465",
+        "latitude": "-12.0931"
+    },
+    {
+        "country_code": "PHL",
+        "country": "Philippines",
+        "region": "East Asia & Pacific",
+        "income_level": "Lower middle income",
+        "capital_city": "Manila",
+        "longitude": "121.035",
+        "latitude": "14.5515"
+    },
+    {
+        "country_code": "PLW",
+        "country": "Palau",
+        "region": "East Asia & Pacific",
+        "income_level": "High income",
+        "capital_city": "Koror",
+        "longitude": "134.479",
+        "latitude": "7.34194"
+    },
+    {
+        "country_code": "PNG",
+        "country": "Papua New Guinea",
+        "region": "East Asia & Pacific",
+        "income_level": "Lower middle income",
+        "capital_city": "Port Moresby",
+        "longitude": "147.194",
+        "latitude": "-9.47357"
+    },
+    {
+        "country_code": "POL",
+        "country": "Poland",
+        "region": "Europe & Central Asia",
+        "income_level": "High income",
+        "capital_city": "Warsaw",
+        "longitude": "21.02",
+        "latitude": "52.26"
+    },
+    {
+        "country_code": "PRE",
+        "country": "Pre-demographic dividend",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "PRI",
+        "country": "Puerto Rico (US)",
+        "region": "Latin America & Caribbean ",
+        "income_level": "High income",
+        "capital_city": "San Juan",
+        "longitude": "-66",
+        "latitude": "18.23"
+    },
+    {
+        "country_code": "PRK",
+        "country": "Korea, Dem. People's Rep.",
+        "region": "East Asia & Pacific",
+        "income_level": "Low income",
+        "capital_city": "Pyongyang",
+        "longitude": "125.754",
+        "latitude": "39.0319"
+    },
+    {
+        "country_code": "PRT",
+        "country": "Portugal",
+        "region": "Europe & Central Asia",
+        "income_level": "High income",
+        "capital_city": "Lisbon",
+        "longitude": "-9.13552",
+        "latitude": "38.7072"
+    },
+    {
+        "country_code": "PRY",
+        "country": "Paraguay",
+        "region": "Latin America & Caribbean ",
+        "income_level": "Upper middle income",
+        "capital_city": "Asuncion",
+        "longitude": "-57.6362",
+        "latitude": "-25.3005"
+    },
+    {
+        "country_code": "PSE",
+        "country": "West Bank and Gaza",
+        "region": "Middle East, North Africa, Afghanistan & Pakistan",
+        "income_level": "Lower middle income",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "PSS",
+        "country": "Pacific island small states",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "PST",
+        "country": "Post-demographic dividend",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "PYF",
+        "country": "French Polynesia",
+        "region": "East Asia & Pacific",
+        "income_level": "High income",
+        "capital_city": "Papeete",
+        "longitude": "-149.57",
+        "latitude": "-17.535"
+    },
+    {
+        "country_code": "QAT",
+        "country": "Qatar",
+        "region": "Middle East, North Africa, Afghanistan & Pakistan",
+        "income_level": "High income",
+        "capital_city": "Doha",
+        "longitude": "51.5082",
+        "latitude": "25.2948"
+    },
+    {
+        "country_code": "ROU",
+        "country": "Romania",
+        "region": "Europe & Central Asia",
+        "income_level": "High income",
+        "capital_city": "Bucharest",
+        "longitude": "26.0979",
+        "latitude": "44.4479"
+    },
+    {
+        "country_code": "RRS",
+        "country": "Resource rich Sub-Saharan Africa countries",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "RUS",
+        "country": "Russian Federation",
+        "region": "Europe & Central Asia",
+        "income_level": "High income",
+        "capital_city": "Moscow",
+        "longitude": "37.6176",
+        "latitude": "55.7558"
+    },
+    {
+        "country_code": "RWA",
+        "country": "Rwanda",
+        "region": "Sub-Saharan Africa ",
+        "income_level": "Low income",
+        "capital_city": "Kigali",
+        "longitude": "30.0587",
+        "latitude": "-1.95325"
+    },
+    {
+        "country_code": "SAS",
+        "country": "South Asia",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "SAU",
+        "country": "Saudi Arabia",
+        "region": "Middle East, North Africa, Afghanistan & Pakistan",
+        "income_level": "High income",
+        "capital_city": "Riyadh",
+        "longitude": "46.6977",
+        "latitude": "24.6748"
+    },
+    {
+        "country_code": "SDN",
+        "country": "Sudan",
+        "region": "Sub-Saharan Africa ",
+        "income_level": "Low income",
+        "capital_city": "Khartoum",
+        "longitude": "32.5363",
+        "latitude": "15.5932"
+    },
+    {
+        "country_code": "SEN",
+        "country": "Senegal",
+        "region": "Sub-Saharan Africa ",
+        "income_level": "Lower middle income",
+        "capital_city": "Dakar",
+        "longitude": "-17.4734",
+        "latitude": "14.7247"
+    },
+    {
+        "country_code": "SGP",
+        "country": "Singapore",
+        "region": "East Asia & Pacific",
+        "income_level": "High income",
+        "capital_city": "Singapore",
+        "longitude": "103.85",
+        "latitude": "1.28941"
+    },
+    {
+        "country_code": "SLB",
+        "country": "Solomon Islands",
+        "region": "East Asia & Pacific",
+        "income_level": "Lower middle income",
+        "capital_city": "Honiara",
+        "longitude": "159.949",
+        "latitude": "-9.42676"
+    },
+    {
+        "country_code": "SLE",
+        "country": "Sierra Leone",
+        "region": "Sub-Saharan Africa ",
+        "income_level": "Low income",
+        "capital_city": "Freetown",
+        "longitude": "-13.2134",
+        "latitude": "8.4821"
+    },
+    {
+        "country_code": "SLV",
+        "country": "El Salvador",
+        "region": "Latin America & Caribbean ",
+        "income_level": "Upper middle income",
+        "capital_city": "San Salvador",
+        "longitude": "-89.2073",
+        "latitude": "13.7034"
+    },
+    {
+        "country_code": "SMR",
+        "country": "San Marino",
+        "region": "Europe & Central Asia",
+        "income_level": "High income",
+        "capital_city": "San Marino",
+        "longitude": "12.4486",
+        "latitude": "43.9322"
+    },
+    {
+        "country_code": "SOM",
+        "country": "Somalia, Fed. Rep.",
+        "region": "Sub-Saharan Africa ",
+        "income_level": "Low income",
+        "capital_city": "Mogadishu",
+        "longitude": "45.3254",
+        "latitude": "2.07515"
+    },
+    {
+        "country_code": "SRB",
+        "country": "Serbia",
+        "region": "Europe & Central Asia",
+        "income_level": "Upper middle income",
+        "capital_city": "Belgrade",
+        "longitude": "20.4656",
+        "latitude": "44.8024"
+    },
+    {
+        "country_code": "SSA",
+        "country": "Sub-Saharan Africa (excluding high income)",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "SSD",
+        "country": "South Sudan",
+        "region": "Sub-Saharan Africa ",
+        "income_level": "Low income",
+        "capital_city": "Juba",
+        "longitude": "31.6",
+        "latitude": "4.85"
+    },
+    {
+        "country_code": "SSF",
+        "country": "Sub-Saharan Africa ",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "SST",
+        "country": "Small states",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "STP",
+        "country": "Sao Tome and Principe",
+        "region": "Sub-Saharan Africa ",
+        "income_level": "Lower middle income",
+        "capital_city": "Sao Tome",
+        "longitude": "6.6071",
+        "latitude": "0.20618"
+    },
+    {
+        "country_code": "SUR",
+        "country": "Suriname",
+        "region": "Latin America & Caribbean ",
+        "income_level": "Upper middle income",
+        "capital_city": "Paramaribo",
+        "longitude": "-55.1679",
+        "latitude": "5.8232"
+    },
+    {
+        "country_code": "SVK",
+        "country": "Slovak Republic",
+        "region": "Europe & Central Asia",
+        "income_level": "High income",
+        "capital_city": "Bratislava",
+        "longitude": "17.1073",
+        "latitude": "48.1484"
+    },
+    {
+        "country_code": "SVN",
+        "country": "Slovenia",
+        "region": "Europe & Central Asia",
+        "income_level": "High income",
+        "capital_city": "Ljubljana",
+        "longitude": "14.5044",
+        "latitude": "46.0546"
+    },
+    {
+        "country_code": "SWE",
+        "country": "Sweden",
+        "region": "Europe & Central Asia",
+        "income_level": "High income",
+        "capital_city": "Stockholm",
+        "longitude": "18.0645",
+        "latitude": "59.3327"
+    },
+    {
+        "country_code": "SWZ",
+        "country": "Eswatini",
+        "region": "Sub-Saharan Africa ",
+        "income_level": "Lower middle income",
+        "capital_city": "Mbabane",
+        "longitude": "31.4659",
+        "latitude": "-26.5225"
+    },
+    {
+        "country_code": "SXM",
+        "country": "Sint Maarten (Dutch part)",
+        "region": "Latin America & Caribbean ",
+        "income_level": "High income",
+        "capital_city": "Philipsburg",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "SXZ",
+        "country": "Sub-Saharan Africa excluding South Africa",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "SYC",
+        "country": "Seychelles",
+        "region": "Sub-Saharan Africa ",
+        "income_level": "High income",
+        "capital_city": "Victoria",
+        "longitude": "55.4466",
+        "latitude": "-4.6309"
+    },
+    {
+        "country_code": "SYR",
+        "country": "Syrian Arab Republic",
+        "region": "Middle East, North Africa, Afghanistan & Pakistan",
+        "income_level": "Low income",
+        "capital_city": "Damascus",
+        "longitude": "36.3119",
+        "latitude": "33.5146"
+    },
+    {
+        "country_code": "TCA",
+        "country": "Turks and Caicos Islands",
+        "region": "Latin America & Caribbean ",
+        "income_level": "High income",
+        "capital_city": "Grand Turk",
+        "longitude": "-71.141389",
+        "latitude": "21.4602778"
+    },
+    {
+        "country_code": "TCD",
+        "country": "Chad",
+        "region": "Sub-Saharan Africa ",
+        "income_level": "Low income",
+        "capital_city": "N'Djamena",
+        "longitude": "15.0445",
+        "latitude": "12.1048"
+    },
+    {
+        "country_code": "TEA",
+        "country": "East Asia & Pacific (IDA & IBRD countries)",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "TEC",
+        "country": "Europe & Central Asia (IDA & IBRD countries)",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "TGO",
+        "country": "Togo",
+        "region": "Sub-Saharan Africa ",
+        "income_level": "Low income",
+        "capital_city": "Lome",
+        "longitude": "1.2255",
+        "latitude": "6.1228"
+    },
+    {
+        "country_code": "THA",
+        "country": "Thailand",
+        "region": "East Asia & Pacific",
+        "income_level": "Upper middle income",
+        "capital_city": "Bangkok",
+        "longitude": "100.521",
+        "latitude": "13.7308"
+    },
+    {
+        "country_code": "TJK",
+        "country": "Tajikistan",
+        "region": "Europe & Central Asia",
+        "income_level": "Lower middle income",
+        "capital_city": "Dushanbe",
+        "longitude": "68.7864",
+        "latitude": "38.5878"
+    },
+    {
+        "country_code": "TKM",
+        "country": "Turkmenistan",
+        "region": "Europe & Central Asia",
+        "income_level": "Upper middle income",
+        "capital_city": "Ashgabat",
+        "longitude": "58.3794",
+        "latitude": "37.9509"
+    },
+    {
+        "country_code": "TLA",
+        "country": "Latin America & the Caribbean (IDA & IBRD countries)",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "TLS",
+        "country": "Timor-Leste",
+        "region": "East Asia & Pacific",
+        "income_level": "Lower middle income",
+        "capital_city": "Dili",
+        "longitude": "125.567",
+        "latitude": "-8.56667"
+    },
+    {
+        "country_code": "TMN",
+        "country": "Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "TON",
+        "country": "Tonga",
+        "region": "East Asia & Pacific",
+        "income_level": "Upper middle income",
+        "capital_city": "Nuku'alofa",
+        "longitude": "-175.216",
+        "latitude": "-21.136"
+    },
+    {
+        "country_code": "TSA",
+        "country": "South Asia (IDA & IBRD)",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "TSS",
+        "country": "Sub-Saharan Africa (IDA & IBRD countries)",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "TTO",
+        "country": "Trinidad and Tobago",
+        "region": "Latin America & Caribbean ",
+        "income_level": "High income",
+        "capital_city": "Port-of-Spain",
+        "longitude": "-61.4789",
+        "latitude": "10.6596"
+    },
+    {
+        "country_code": "TUN",
+        "country": "Tunisia",
+        "region": "Middle East, North Africa, Afghanistan & Pakistan",
+        "income_level": "Lower middle income",
+        "capital_city": "Tunis",
+        "longitude": "10.21",
+        "latitude": "36.7899"
+    },
+    {
+        "country_code": "TUR",
+        "country": "Turkiye",
+        "region": "Europe & Central Asia",
+        "income_level": "Upper middle income",
+        "capital_city": "Ankara",
+        "longitude": "32.3606",
+        "latitude": "39.7153"
+    },
+    {
+        "country_code": "TUV",
+        "country": "Tuvalu",
+        "region": "East Asia & Pacific",
+        "income_level": "Upper middle income",
+        "capital_city": "Funafuti",
+        "longitude": "179.089567",
+        "latitude": "-8.6314877"
+    },
+    {
+        "country_code": "TZA",
+        "country": "Tanzania",
+        "region": "Sub-Saharan Africa ",
+        "income_level": "Lower middle income",
+        "capital_city": "Dodoma",
+        "longitude": "35.7382",
+        "latitude": "-6.17486"
+    },
+    {
+        "country_code": "UGA",
+        "country": "Uganda",
+        "region": "Sub-Saharan Africa ",
+        "income_level": "Low income",
+        "capital_city": "Kampala",
+        "longitude": "32.5729",
+        "latitude": "0.314269"
+    },
+    {
+        "country_code": "UKR",
+        "country": "Ukraine",
+        "region": "Europe & Central Asia",
+        "income_level": "Upper middle income",
+        "capital_city": "Kiev",
+        "longitude": "30.5038",
+        "latitude": "50.4536"
+    },
+    {
+        "country_code": "UMC",
+        "country": "Upper middle income",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "URY",
+        "country": "Uruguay",
+        "region": "Latin America & Caribbean ",
+        "income_level": "High income",
+        "capital_city": "Montevideo",
+        "longitude": "-56.0675",
+        "latitude": "-34.8941"
+    },
+    {
+        "country_code": "USA",
+        "country": "United States",
+        "region": "North America",
+        "income_level": "High income",
+        "capital_city": "Washington D.C.",
+        "longitude": "-77.032",
+        "latitude": "38.8895"
+    },
+    {
+        "country_code": "UZB",
+        "country": "Uzbekistan",
+        "region": "Europe & Central Asia",
+        "income_level": "Lower middle income",
+        "capital_city": "Tashkent",
+        "longitude": "69.269",
+        "latitude": "41.3052"
+    },
+    {
+        "country_code": "VCT",
+        "country": "St. Vincent and the Grenadines",
+        "region": "Latin America & Caribbean ",
+        "income_level": "Upper middle income",
+        "capital_city": "Kingstown",
+        "longitude": "-61.2653",
+        "latitude": "13.2035"
+    },
+    {
+        "country_code": "VEN",
+        "country": "Venezuela, RB",
+        "region": "Latin America & Caribbean ",
+        "income_level": "Not classified",
+        "capital_city": "Caracas",
+        "longitude": "-69.8371",
+        "latitude": "9.08165"
+    },
+    {
+        "country_code": "VGB",
+        "country": "British Virgin Islands",
+        "region": "Latin America & Caribbean ",
+        "income_level": "High income",
+        "capital_city": "Road Town",
+        "longitude": "-64.623056",
+        "latitude": "18.431389"
+    },
+    {
+        "country_code": "VIR",
+        "country": "Virgin Islands (U.S.)",
+        "region": "Latin America & Caribbean ",
+        "income_level": "High income",
+        "capital_city": "Charlotte Amalie",
+        "longitude": "-64.8963",
+        "latitude": "18.3358"
+    },
+    {
+        "country_code": "VNM",
+        "country": "Viet Nam",
+        "region": "East Asia & Pacific",
+        "income_level": "Lower middle income",
+        "capital_city": "Hanoi",
+        "longitude": "105.825",
+        "latitude": "21.0069"
+    },
+    {
+        "country_code": "VUT",
+        "country": "Vanuatu",
+        "region": "East Asia & Pacific",
+        "income_level": "Lower middle income",
+        "capital_city": "Port-Vila",
+        "longitude": "168.321",
+        "latitude": "-17.7404"
+    },
+    {
+        "country_code": "WLD",
+        "country": "World",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "WSM",
+        "country": "Samoa",
+        "region": "East Asia & Pacific",
+        "income_level": "Upper middle income",
+        "capital_city": "Apia",
+        "longitude": "-171.752",
+        "latitude": "-13.8314"
+    },
+    {
+        "country_code": "XKX",
+        "country": "Kosovo",
+        "region": "Europe & Central Asia",
+        "income_level": "Upper middle income",
+        "capital_city": "Pristina",
+        "longitude": "20.926",
+        "latitude": "42.565"
+    },
+    {
+        "country_code": "XZN",
+        "country": "Sub-Saharan Africa excluding South Africa and Nigeria",
+        "region": "Aggregates",
+        "income_level": "Aggregates",
+        "capital_city": "",
+        "longitude": "",
+        "latitude": ""
+    },
+    {
+        "country_code": "YEM",
+        "country": "Yemen, Rep.",
+        "region": "Middle East, North Africa, Afghanistan & Pakistan",
+        "income_level": "Low income",
+        "capital_city": "Sana'a",
+        "longitude": "44.2075",
+        "latitude": "15.352"
+    },
+    {
+        "country_code": "ZAF",
+        "country": "South Africa",
+        "region": "Sub-Saharan Africa ",
+        "income_level": "Upper middle income",
+        "capital_city": "Pretoria",
+        "longitude": "28.1871",
+        "latitude": "-25.746"
+    },
+    {
+        "country_code": "ZMB",
+        "country": "Zambia",
+        "region": "Sub-Saharan Africa ",
+        "income_level": "Lower middle income",
+        "capital_city": "Lusaka",
+        "longitude": "28.2937",
+        "latitude": "-15.3982"
+    },
+    {
+        "country_code": "ZWE",
+        "country": "Zimbabwe",
+        "region": "Sub-Saharan Africa ",
+        "income_level": "Lower middle income",
+        "capital_city": "Harare",
+        "longitude": "31.0672",
+        "latitude": "-17.8312"
+    }
+]
